@@ -1388,7 +1388,7 @@ func (m *Model) openEditor() tea.Cmd {
 		directory = os.TempDir()
 	}
 
-	file, err := os.CreateTemp(directory, "scry-draft-*.txt")
+	file, err := os.CreateTemp(directory, "scry-draft-*.md")
 
 	if err != nil {
 		return m.setNotice("Can't create the draft file: " + err.Error())
