@@ -1,6 +1,6 @@
 module github.com/siliconwitch/scry
 
-go 1.27.4
+go 1.27.5
 
 require (
 	charm.land/bubbles/v2 v2.2.1
@@ -13,8 +13,8 @@ require (
 	github.com/lrstanley/bubblezone/v2 v2.0.1
 	github.com/mattn/go-shellwords v1.0.16
 	github.com/yuin/goldmark v1.8.7
-	golang.org/x/crypto v0.59.0
-	golang.org/x/net v0.62.0
+	golang.org/x/crypto v0.60.0
+	golang.org/x/net v0.64.0
 	golang.org/x/sync v0.25.0
 )
 
