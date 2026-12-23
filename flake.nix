@@ -29,7 +29,7 @@
 
             src = ./.;
 
-            vendorHash = "sha256-TZs1DwPGU2X3uP+Vd+PruJ4bl2whudjo3PXboNReRMk=";
+            vendorHash = "sha256-roV1KiqgKdsGZfsGtdGhr92AT7w7RSxaUwtz4gXZJzo=";
 
             env.CGO_ENABLED = 0;
 
